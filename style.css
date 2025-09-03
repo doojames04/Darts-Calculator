@@ -1,0 +1,462 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+/* Navigation Menu */
+nav {
+    width: 80%;
+    background-color: #333;
+    text-align: center;
+    padding-top: 53px;
+    padding-right: 150px;
+    padding-left: 150px;
+    padding-bottom: 26px;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    background-position: center 0%;
+}
+
+/* Menu List */
+nav ul {
+    list-style: none;
+    padding-bottom: 0;
+    margin-top: auto;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: auto;
+}
+
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+body nav {
+    background-color: #000000;
+    padding-top: 28px;
+    padding-bottom: 28px;
+}
+
+
+/* Menu Links */
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: large;
+    padding: 10px 15px;
+    transition: 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+#wrapprer #hero img {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    display: inline-block;
+}
+
+#wrapprer main h2 {
+    text-align: center;
+}
+
+
+h1 {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding-top: 0px;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-bottom: 5px;
+    font-size: 3em;
+    text-transform: uppercase;
+    background-color: #FFFFFF;
+    margin-left: auto;
+    margin-right: auto;
+    min-width: 0px;
+    text-align: center;
+}
+
+
+.menu li .active { /* */
+    color: #FFFFFF;
+}
+#wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#Opening {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#Opening aside {
+    order: 2; /* Moves the image to the right */
+    margin-left: 20px;
+}
+
+#Opening p {
+    flex: 1;
+    text-align: center;
+}
+#wrapper .hero-content img {
+    margin-left: 0px;
+    font-size: medium;
+
+}
+.column p a {
+    font-size: xx-large;
+    color: #F1F1F1;
+    text-decoration: none;
+}
+/* Image Hover Effect */
+.column img {
+    transition: transform 0.3s ease-in-out;
+}
+
+.column img:hover {
+    transform: scale(1.1); /* Slightly zoom in */
+}
+
+body h2 {
+    text-align: center;
+    font-size: xx-large;
+}
+
+#hero {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    padding-right: 42px;
+    padding-left: 42px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+
+.column {
+    text-align: center;
+    width: 33%; /* Ensures the images align evenly */
+}
+#wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#Opening {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#Opening aside {
+    order: 2; /* Moves the image to the right */
+    margin-left: 20px;
+}
+
+
+
+#hero {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: #000000;
+    margin-bottom: 40px;
+    padding-left: 0px;
+    padding-bottom: 0px;
+}
+#hero div h2 {
+    color: #FFFFFF;
+    float: none;
+}
+.hero-content p img {
+    float: right;
+}
+
+
+#wrapper .hero-content p {
+    color: #000000;
+    font-size: xx-large;
+    text-align: left;
+    background-color: #FFFFFF;
+    
+}
+
+
+.column {
+    text-align: center;
+    width: 30%; /* Ensures the images align evenly */
+}
+#wrapper h2 {
+    text-align: center;
+    margin-top: 0px;
+}
+#Opening aside img {
+    margin-top: 21px;
+    margin-left: auto;
+    margin-right: auto;
+    min-width: 0px;
+    min-height: 0px;
+    padding-left: 0px;
+}
+#hero .column img {
+    margin-right: auto;
+    margin-left: auto;  /* Keep centered on page*/
+
+}
+footer {
+    text-align: center;
+    color: #FFFFFF;
+    background-color: #000000;
+    padding-top: 8px;  /* creates more space */
+    padding-bottom: 8px;
+    padding-right: 0px; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+div {
+	width: 100%	 /* cover whole */
+}
+
+.hero-content div p {
+    float: left;
+}
+
+div p img {
+    border: thick solid #000000;
+	
+}
+#wrapper #Intro h2 {
+    text-align: left;
+
+}
+
+div a img {
+    margin-left: auto;
+    margin-right: auto;
+}
+#Intro .heading-Container h2 {
+    display: inline;
+    float: left;
+    text-align: center;
+}
+#Intro div #newsletter {
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#wRanking p img {
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+
+
+#Intro .links img {
+    margin-left: 71px;
+}#wrapper p {
+    font-size: xx-large;
+    float: left;
+}
+#wrapper #wRanking p {
+    float: right;
+}
+#wrapper #wRanking h2 {
+    padding-bottom: 0px;
+    margin-right: auto;
+    margin-left: auto;
+    padding-top: 0px;
+    margin-top: 28px;
+    text-align: center;
+}
+
+
+#wrapper #wRanking p img {
+    margin-top: -46px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+
+
+#wRanking p img {
+    float: left;
+}
+
+#wrapper #wRanking h2 {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.container {
+    display: flex;  
+    justify-content: space-between; /* Distributes items evenly */
+    align-items: flex-start; /* Aligns items at the top */
+    gap: 20px; /* Adds spacing between each column */
+    flex-wrap: wrap; /* Ensures responsiveness */
+}
+
+.row {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 300px;
+    flex: 1; /* Allows flexible resizing */
+}
+
+h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.row img {
+    width: 100%; /* Makes the image fill its container */
+    height: auto;
+    border-radius: 5px;
+}
+/* Smooth image hover effect */
+.row img {
+    transition: transform 0.3s ease-in-out;
+}
+
+.row img:hover {
+    transform: scale(1.1); /* Zooms in the image slightly */
+}
+footer p a {
+    color: #FFFFFF;
+}
+h1 {
+}
+body {
+}
+#cal {
+	 font-family: Arial, sans-serif;
+  background-color: #f4f9f8;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+h1 {
+}
+#cal h1 {
+}
+#chart {
+}
+#chart img {
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0px;
+
+}
+
+
+
+@media screen and (max-width: 768px) {
+    /* Stack the menu items vertically */
+    nav ul.menu {
+        text-align: left;
+        padding: 0;
+        margin: 0;
+    }
+
+    nav ul.menu li {
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    /* Make the links more accessible on smaller screens */
+    nav ul.menu li a {
+        display: block;
+        padding: 10px;
+        font-size: 20px;
+    }
+
+}
+
+#calMain {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#calMain h1 {
+  text-align: center;
+  color: #333;
+}
+
+#calMain label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+#calMain input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+#calMain button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: #2c7;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#calMain button:hover {
+  background-color: #2a5;
+}
+
+#gameArea {
+  margin-top: 20px;
+}
+
+#scoreHistory {
+  margin-top: 15px;
+  list-style-type: none;
+  padding: 0;
+}
+
+#scoreHistory li {
+  margin-bottom: 5px;
+}
+
+#errorMsg {
+  color: red;
+  margin-top: 10px;
+}
+
+#chart {
+  margin-top: 40px;
+  text-align: center;
+}
+
+#chart img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ccc;
+}
+

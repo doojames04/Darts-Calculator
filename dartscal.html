@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <link href="style.css" rel="stylesheet" type="text/css">
+  <script src="js/dart-calculator.js" defer></script>
+  <title>Darts Scoring Calculator</title>
+</head>
+	 <div id = "calMain"> 
+<body>
+	
+  <h1>Darts Scoring Calculator</h1>
+
+  <label for="startingScore">Starting Score:</label>
+  <input type="number" id="startingScore" value="501" />
+  <button onclick="startGame()">Start Game</button>
+
+  <div id="gameArea" style="display:none;">
+    <h2>Remaining Score: <span id="remaining">501</span></h2>
+	
+
+    <label for="scoreInput">Enter Score:</label>
+    <input type="number" id="scoreInput" min="0" max="180" />
+    <button onclick="submitScore()">Submit Score</button>
+
+    <p id="errorMsg"></p>
+
+    <ul id="scoreHistory"></ul>
+
+    <button onclick="resetGame()">Reset Game</button>
+    </div>
+	
+
+	<div id = "chart"> 
+		<h3>Suggested Finish: <span id="checkout">--</span></h3>
+	<h2> Check out chart</h2>
+		<p> <img src="Images/$_57.jpeg" width="1131" height="1600" alt=""/> </p>
+
+	</div>
+	
+	
+</body>
+</html>
